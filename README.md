@@ -1,8 +1,13 @@
 # driftwright
 
 ```
-   ~~~  ~~~    *
-     ~~~    ~~~
+                                                          . * .
+              ▄▄██▄                            ▄██▄▄
+             ███████▄                        ▄███████
+           ▄██████████                      ██████████▄
+          ▄████████████▄                  ▄████████████▄
+        ▄████████████████                ████████████████▄
+▄▄▄▄▄▄▄████████████████████▄▄▄▄▄▄▄▄▄▄▄▄████████████████████▄▄▄▄▄▄▄
 ```
 
 Small, test-backed fixes to open-source Python — [optiland](https://github.com/optiland/optiland) and neighboring projects.
